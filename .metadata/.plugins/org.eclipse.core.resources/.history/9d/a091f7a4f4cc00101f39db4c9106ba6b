@@ -1,0 +1,5 @@
+spring.application.name=quizConfigServer
+spring.cloud.config.server.git.url=https://github.com/himanshu0ic7/quizConfigSever123.git
+spring.cloud.config.server.git.default-label=main
+server.port=8888
+spring.cloud.config.server.git.search-paths=config-repo

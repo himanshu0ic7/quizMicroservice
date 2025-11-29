@@ -1,0 +1,5 @@
+package com.microservices.quizService.feign;
+
+public class QuizInterfaceFallback {
+
+}

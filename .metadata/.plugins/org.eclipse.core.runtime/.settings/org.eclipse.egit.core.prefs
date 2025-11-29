@@ -1,0 +1,4 @@
+GitRepositoriesView.GitDirectories=/Users/priyanshukumarsaw/Documents/Chubb/eclipseMicroServicesQuiz/quizEurekaServer/.git\:/Users/priyanshukumarsaw/Documents/Chubb/eclipseMicroServicesQuiz/quizAPIGateway/.git\:/Users/priyanshukumarsaw/Documents/Chubb/eclipseMicroServicesQuiz/quizService/.git\:/Users/priyanshukumarsaw/Documents/Chubb/eclipseMicroServicesQuiz/quizApp/.git\:/Users/priyanshukumarsaw/Documents/Chubb/eclipseMicroServicesQuiz/questionService/.git\:
+GitRepositoriesView.GitDirectories.relative=quizEurekaServer/.git\:quizAPIGateway/.git\:quizService/.git\:quizApp/.git\:questionService/.git\:
+core_autoIgnoreDerivedResources=false
+eclipse.preferences.version=1

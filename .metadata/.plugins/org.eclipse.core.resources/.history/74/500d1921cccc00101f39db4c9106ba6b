@@ -1,0 +1,5 @@
+spring.application.name=quizService
+spring.data.mongodb.uri=mongodb+srv://himanshu0ic7:KHMDzFNWYY7sUeX2@cluster0.ivtkqs7.mongodb.net/?appName=Cluster0
+spring.data.mongodb.database=questionDB
+logging.level.org.springframework.data.mongodb.core.MongoTemplate=DEBUG
+server.port=9099
